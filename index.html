@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Saw Ye Yint Paing Oo 🎉</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      background: url('https://wallpapers.com/images/hd/anime-boy-watching-sunset-ix3y94xv5dudm1fx.jpg') center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      color: #ffffff;
+      text-align: center;
+      overflow: hidden;
+      position: relative;
+    }
+
+    /* Overlay */
+    body::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgb(0, 17, 167);
+      z-index: 0;
+    }
+
+    h1 {
+      font-size: 3em;
+      font-weight: 600;
+      z-index: 2;
+      animation: fadeInDown 1.5s ease-in-out;
+    }
+
+    h2 {
+      font-size: 1.6em;
+      margin-top: 10px;
+      z-index: 2;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    .message {
+      max-width: 700px;
+      margin-top: 25px;
+      font-size: 1.2em;
+      z-index: 2;
+      background: rgba(2, 216, 98, 0.47);
+      padding: 20px 25px;
+      border-radius: 15px;
+      backdrop-filter: blur(5px);
+      animation: fadeInUp 2s ease-in-out;
+    }
+
+    @keyframes fadeInDown {
+      0% { opacity: 0; transform: translateY(-40px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeInUp {
+      0% { opacity: 0; transform: translateY(40px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    .footer {
+      position: absolute;
+      bottom: 15px;
+      font-size: 0.9em;
+      opacity: 0.8;
+      z-index: 2;
+      animation: fadeIn 3s ease-in-out;
+    }
+
+    /* Floating balloons animation */
+    .balloon {
+      position: absolute;
+      bottom: -100px;
+      width: 50px;
+      height: 70px;
+      background-color: #ffb703;
+      border-radius: 50%;
+      animation: float 8s ease-in-out infinite;
+      z-index: 1;
+    }
+
+    .balloon:nth-child(1) {
+      left: 10%;
+      animation-delay: 0s;
+      background-color: #90e0ef;
+    }
+
+    .balloon:nth-child(2) {
+      left: 50%;
+      animation-delay: 2s;
+      background-color: #ff006e;
+    }
+
+    .balloon:nth-child(3) {
+      left: 80%;
+      animation-delay: 4s;
+      background-color: #ffd60a;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0) rotate(0deg); opacity: 0.9; }
+      50% { transform: translateY(-500px) rotate(10deg); opacity: 1; }
+      100% { transform: translateY(-1000px) rotate(-10deg); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="balloon"></div>
+  <div class="balloon"></div>
+  <div class="balloon"></div>
+
+  <h1>🎉 ပျော်ရွှင်စရာမွေးနေ့ဖြစ်ပါစေ 🎂</h1>
+  <h2>Saw Ye Yint Paing Oo 💫</h2>
+  
+  <div class="message">
+    <p>
+      <!-- 💌 Your personal message goes here -->
+      Hey Saw ,  
+      Happy birthday to you ! 🎉  
+      You’re a nice person who deserves all the joy, laughter, and success in this world.  
+      I wish you have a great day every day  haha . 💫  
+      All the best for your all exams in future.
+      just remember you are a nice person too, don't think about what other people say😌.
+      I hope you achieve the highest level in Mobile legends game 😁🫡.
+      I hope you meet best people in your life and be with someone you love the most 😜.
+      I don't know what to say but just remember if you need help i will help you as always i do 🫡.
+      See you soon , and all the best again for your exams.
+      Reminder : be aware of attendance from the next semester and maintain it😂.
+    </p>
+  </div>
+
+  <div class="footer">From your indian friend - Mudra</div>
+</body>
+</html>
